@@ -3,6 +3,8 @@
 Готові збірки месенджера **Обрій** для Windows, Linux і Android.
 Коду тут немає - лише файли для завантаження.
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 Завантажувати зручніше зі сторінки з інструкціями:
 **https://obriy.luchezarikcentr.com/download**
 
